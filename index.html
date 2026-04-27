@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jassy.ai - Al maghribi · darija · anonymous</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="paymentModal" class="modal">
+        <div class="modal-content">
+            <h2><i class="fa-solid fa-shield-halved"></i> jassy.ai</h2>
+            <p>باش تخدم بـ jassy.ai بكل خصوصية وبدون حدود، خلص الاشتراك ديالك.</p>
+            <div class="wallet-box">
+                <p>صيفط USDT (شبكة BEP20 أو ERC20) لهاد العنوان:</p>
+                <code>0x832a22d9b36f8c7caeda657084956171ef4adad9</code>
+            </div>
+            <input type="text" id="txHash" placeholder="حط رقم العملية (TxHash) هنا..." />
+            <button onclick="verifyPayment()">تأكيد الدفع</button>
+            <p id="paymentStatus"></p>
+        </div>
+    </div>
+
+    <div id="appContainer" class="hidden">
+        <header>
+            <div class="logo-info">
+                <i class="fa-solid fa-shield-halved"></i>
+                <div>
+                    <h1>jassy.ai</h1>
+                    <span>Al maghribi · darija · anonymous</span>
+                </div>
+            </div>
+            <button onclick="clearConversation()" class="btn-clear">
+                <i class="fa-regular fa-trash-can"></i> Mse7 lconversation
+            </button>
+        </header>
+
+        <div id="chatBox" class="chat-box">
+            <div class="welcome-msg">
+                <i class="fa-solid fa-shield-halved welcome-icon"></i>
+                <h2>Salam, ana jassy.ai</h2>
+                <p>S2lni 3la ay haja b darija. Lconversation dyalk anonymous w mab9a mssjla 3andna.</p>
+            </div>
+        </div>
+
+        <div class="input-area">
+            <input type="file" id="fileUpload" class="hidden" accept="image/*">
+            <label for="fileUpload" class="btn-icon"><i class="fa-regular fa-image"></i></label>
+            <input type="text" id="userInput" placeholder="Kteb message b darija..." onkeypress="handleEnter(event)">
+            <button class="btn-icon" onclick="sendMessage()"><i class="fa-regular fa-paper-plane"></i></button>
+        </div>
+        <div class="footer-note">
+            <i class="fa-solid fa-shield-check"></i> Lconv kayb9a 3andek f browser GHIR · makaynach logs
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
